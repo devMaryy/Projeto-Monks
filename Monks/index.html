@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Maria Eduarda Rodrigues Simões">
+    <meta name="description" content="Case Técnico da .monks, uma página responsiva, que funciona tanto em dispositivos 
+    móveis quanto em desktop, com HTML, CSS e JavaScript.">
+    <title>.Monks - Case Técnico 2025</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="./images/icon-monks.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+
+        <nav>
+            <a class="logo" href="https://www.monks.com/pt" target="_blank">.monks</a>
+            <ul>
+                <li class="cat"><a href="#Category1">Principais</a></li>
+                <li class="cat"><a href="#Category2">Baixar</a></li>
+                <li class="cat"><a href="#Category3">Informações</a></li>
+                <li class="cat"><a href="#Category4">Formulário</a></li>
+            </ul>
+        </nav>
+
+        <div class="menu-mobile">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero-lp">
+            <div class="hero-content">
+                <h1>Onde arquitetura, tecnologia e inovação se encontram</h1>
+                <p>Exploramos soluções inteligentes, design visionário e experiências que moldam as cidades do futuro
+                </p>
+            </div>
+            <img class="monks-img" src="./images/monks-header.png" alt="Imagem escrito .monks">
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section class="products">
+            <div class="products-content">
+                <h2>O novo olhar sobre cidades e inovação</h2>
+                <p>Projetos e referências que revelam como o design urbano evolui com automação, engenharia avançada e
+                    criatividade digital.</p>
+
+                <div class="cards">
+                    <div class="card">
+                        <img src="./images/product-image-1.png" alt="Imagem 1">
+                        <h4>Cidades Inteligentes</h4>
+                        <p>Inovações que tornam os centros urbanos mais conectados, eficientes e sustentáveis.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="./images/product-image-2.png" alt="Imagem 2">
+                        <h4>Arquitetura Futurista</h4>
+                        <p>Construções que combinam estética arrojada com tecnologias emergentes.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="./images/product-image-3.png" alt="Imagem 3">
+                        <h4>Engenharia Avançada</h4>
+                        <p>Estruturas impressionantes que elevam o padrão da construção moderna.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="./images/product-image-4.png" alt="Imagem 4">
+                        <h4>Mobilidade e Infraestrutura</h4>
+                        <p>Soluções que repensam deslocamento, integração urbana e planejamento digital.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section class="gallery" id="Category1">
+            <div class="gallery-content">
+                <div class="colunm-1">
+                    <h4>Um novo olhar sobre as metrópoles</h4>
+                    <p>Cada cidade carrega histórias, movimentos e perspectivas que revelam como vivemos e para onde
+                        estamos indo.</p>
+                    <img src="./images/gallery-1.png" alt="Imagem 1">
+                </div>
+                <div class="colunm-2">
+                    <img src="./images/gallery-2.png" alt="Imagem 2">
+                    <img src="./images/gallery-3.png" alt="Imagem 3">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- APP SECTION -->
+        <section class="app" id="Category2">
+            <div class="app-container">
+                <div class="app-text">
+                    <h3>Descubra mais com nosso app</h3>
+                    <p>Fique por dentro de tendências urbanas, descubra novos lugares e receba recomendações
+                        personalizadas. Baixe o app e tenha tudo o que precisa.</p>
+                </div>
+
+                <div class="app-img">
+                    <img class="img-app" src="./images/app-store.png" alt="Baixar na AppStore">
+                    <img class="img-play" src="./images/google-play.png" alt="Baixar no GooglePlay">
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCTS-BTN SECTION -->
+        <section class="products-btn">
+            <h2>Produtos mais procurados</h2>
+
+            <div class="tags-container">
+                <span class="tag">Perfumaria</span>
+                <span class="tag">Corpo e banho</span>
+                <span class="tag">Hidratante</span>
+                <span class="tag">Desodorante</span>
+                <span class="tag">Cabelos</span>
+                <span class="tag">Maquiagem</span>
+                <span class="tag">Rosto</span>
+                <span class="tag">Casa</span>
+                <span class="tag">Infantil</span>
+                <span class="tag">Shampoo</span>
+                <span class="tag">Sabonete</span>
+                <span class="tag">Body splash</span>
+                <span class="tag">Óleo corporal</span>
+                <span class="tag">Corretivo</span>
+                <span class="tag">Proteção solar</span>
+            </div>
+        </section>
+
+        <!-- CARDS SECTION -->
+        <section class="cards-section" id="Category3">
+            <div class="card2">
+                <h4>Mapas inteligentes das cidades</h4>
+                <p>Descubra espaços urbanos a partir de rotas tecnológicas que revelam histórias, contrastes e soluções
+                    arquitetônicas inovadoras.</p>
+
+                <button>Descobrir</button>
+            </div>
+
+            <div class="card2">
+                <h4>Inspirações que conectam</h4>
+                <p>Conteúdos que unem arquitetura, design e tecnologia para apresentar novos olhares sobre a evolução
+                    das cidades e seus ecossistemas visuais.</p>
+
+                <button>Explorar</button>
+            </div>
+
+            <div class="card2">
+                <h4>Conexões que inspiram projetos</h4>
+                <p>Encontre pessoas que exploram soluções criativas, debatem cidades inteligentes e revelam caminhos
+                    para uma arquitetura mais integrada.</p>
+
+                <button>Acessar</button>
+            </div>
+        </section>
+
+        <!-- FORMS SECTION -->
+        <section class="forms" id="Category4">
+            <div class="forms-container">
+                <div class="forms-img">
+                    <img src="./images/man-forms.png" alt="Desenho de um homem trabalhando">
+                </div>
+
+                <div class="forms-content">
+                    <h2>Design inteligente como ponte entre criatividade e funcionalidade urbana</h2>
+                    <p>Tendências urbanas ganham vida por meio de soluções inovadoras e funcionais com a .Monks</p>
+                    <p class="text">*Explore conceitos e experiências que ampliam sua visão de futuro, preenchendo o
+                        formulário</p>
+
+                    <form id="secureForm">
+                        <div class="inputs">
+                            <input type="text" name="cat1" placeholder="Categoria*" required size="30" maxlength="30"
+                                pattern="[A-Za-zÀ-ÖØ-öø-ÿ\s]+$">
+                            <input type="text" name="cat2" placeholder="Categoria*" required size="30" maxlength="30"
+                                pattern="[A-Za-zÀ-ÖØ-öø-ÿ\s]+$">
+                            <input type="text" name="cat3" placeholder="Categoria" maxlength="30"
+                                pattern="[A-Za-zÀ-ÖØ-öø-ÿ\s]+$">
+                            <input type="text" name="cat4" placeholder="Categoria" maxlength="30"
+                                pattern="[A-Za-zÀ-ÖØ-öø-ÿ\s]+$">
+                        </div>
+
+                        <div class="seg">
+                            <h5>Verificação de segurança:</h5>
+                            <div class="conta">
+                                <p class="num1"></p>
+                                <p> + </p>
+                                <p class="num2"></p>
+
+                            </div>
+
+                            <h5>=</h5>
+
+                            <div class="input">
+                                <input type="number" id="securityAnswer" min="0" step="1" required>
+                            </div>
+                        </div>
+
+                        <p id="msg" class="msg"></p>
+
+                        <button>Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="div-line"><span class="line"></span></div>
+
+        <div class="icons">
+            <img src="./images/icons-instagram.png" alt="Ícone do Instagram">
+            <img src="./images/icons-whatsapp.png" alt="Ícone do WhatsApp">
+            <img src="./images/icons-twitter.png" alt="Ícone do Twitter (X)">
+            <img src="./images/icons-facebook.png" alt="Ícone do Facebook">
+        </div>
+
+        <h5>.Monks — Tecnologia que transforma experiências urbanas</h5>
+
+        <div class="links">
+            <a href="">Termos</a>
+            <a href="">Sobre nós</a>
+            <a href="">Contatos</a>
+            <a href="https://github.com/devMaryy" target="_blank">Desenvolvido por devMaryy</a>
+        </div>
+    </footer>
+
+</body>
+<script src="./script.js"></script>
+
+</html>
